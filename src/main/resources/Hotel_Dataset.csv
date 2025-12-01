@@ -1,0 +1,6 @@
+hotelName,hotelType,city,country,originCountry,arrivalDate,staysInWeekendNights,stayInWeekNights,adults,children,babies,meal,marketSegment,distributionChannel,isRepeatedGuest,previousCancellations,previousBookingsNotCanceled,reservedRoomType,assignedRoomType,bookingChanges,depositType,agent,company,daysInWaitingList,CustomerType,adr,requiredCarParkingSpaces,totalSpecialRequest,reservationStatus,reservationStatusDate,price,discount,profitMargin
+Hotel Sunshine,Resort,Paris,France,UK,2023-07-01,2,3,2,0,0,Breakfast,Online,Direct,0,0,0,A,A,0,No Deposit,,0,Contract,100.5,1,2,1,2023-07-05,150.0,10,0.3
+Hotel Oceanview,City,London,UK,France,2023-07-02,1,2,1,1,0,Full Board,Corporate,Online,1,0,1,B,B,1,Refundable,,0,Group,200.0,0,1,2,2023-07-06,220.0,20,0.25
+Grand Palace,Resort,Berlin,Germany,Spain,2023-07-03,3,1,2,2,0,Breakfast,Travel Agent,Offline,0,1,0,C,C,0,No Deposit,,0,Contract,120.0,2,0,1,2023-07-07,180.0,0,0.35
+City Inn,City,Rome,Italy,USA,2023-07-04,0,2,1,0,0,Bed & Breakfast,Online,Direct,1,0,1,D,D,0,Refundable,,0,Contract,80.0,0,1,2,2023-07-08,90.0,5,0.2
+Ocean Breeze,Resort,Barcelona,Spain,Italy,2023-07-05,2,2,2,1,0,Half Board,Corporate,Offline,0,0,1,E,E,1,No Deposit,,0,Group,150.0,1,2,1,2023-07-09,170.0,15,0.4
